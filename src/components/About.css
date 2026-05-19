@@ -1,0 +1,134 @@
+.about-section {
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.about-content {
+  width: 100%;
+}
+
+.about-title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 2rem;
+  color: #000;
+  letter-spacing: -1px;
+}
+
+.about-intro {
+  max-width: 800px;
+  margin-bottom: 4rem;
+}
+
+.about-intro p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #666;
+  margin: 0;
+}
+
+.philosophy-section {
+  margin-bottom: 4rem;
+}
+
+.philosophy-subtitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.95rem;
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.philosophy-item {
+  padding: 2rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.philosophy-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.philosophy-number {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #ddd;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+}
+
+.philosophy-item h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 0.75rem;
+}
+
+.philosophy-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+}
+
+.collaboration-section {
+  padding: 3rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.collaboration-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.collaboration-section p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .about-title {
+    font-size: 2.5rem;
+  }
+
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .philosophy-item {
+    padding: 1.5rem;
+  }
+
+  .collaboration-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .collaboration-section h3 {
+    font-size: 1.2rem;
+  }
+}

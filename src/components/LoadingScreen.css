@@ -1,0 +1,128 @@
+.loading-shell {
+  position: fixed;
+  inset: 0;
+  background: #060606;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.loading-terminal {
+  width: min(90vw, 540px);
+  background: #080808;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 35px 120px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  position: relative;
+}
+
+.loading-terminal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+.terminal-header {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #101010;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.terminal-buttons {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.button {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  display: inline-block;
+}
+
+.button.red {
+  background: #ff5f56;
+}
+
+.button.yellow {
+  background: #ffbd2e;
+}
+
+.button.green {
+  background: #27c93f;
+}
+
+.terminal-title {
+  color: #d4d4d4;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.terminal-body {
+  padding: 2rem 1.5rem 2.2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.progress-bar-shell {
+  width: 100%;
+  height: 0.9rem;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #38d89b);
+  border-radius: 999px;
+}
+
+.terminal-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #888;
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+  font-family: 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+.cursor {
+  display: inline-block;
+  width: 1ch;
+  animation: blink 1s steps(2, start) infinite;
+  color: #22c55e;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (max-width: 480px) {
+  .loading-terminal {
+    width: min(95vw, 420px);
+  }
+
+  .terminal-body {
+    padding: 1.5rem 1.25rem 1.8rem;
+  }
+}
